@@ -1,49 +1,49 @@
 [
   {
+    "week": "2026-11-08",
+    "visitors": 1240,
+    "projectName": "internet-radio-v2",
+    "monthlyActiveUsers": 4820
+  },
+  {
     "week": "2026-11-01",
     "visitors": 1235,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
+    "monthlyActiveUsers": 4820
   },
   {
     "week": "2026-10-25",
     "visitors": 1146,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
+    "monthlyActiveUsers": 4820
   },
   {
     "week": "2026-10-18",
     "visitors": 1131,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
+    "monthlyActiveUsers": 4820
   },
   {
     "week": "2026-10-11",
     "visitors": 1093,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
+    "monthlyActiveUsers": 4820
   },
   {
     "week": "2026-10-04",
     "visitors": 980,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
+    "monthlyActiveUsers": 4820
   },
   {
     "week": "2026-09-27",
-    "visitors": 1048,
+    "visitors": 1038,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
-  },
-  {
-    "week": "2026-09-20",
-    "visitors": 1073,
-    "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 4607
+    "monthlyActiveUsers": 4820
   },
   {
     "month": "2026-11-01",
-    "visitors": 1242,
+    "visitors": 2417,
     "projectName": "internet-radio-v2",
     "isMonthly": true
   },
@@ -61,7 +61,7 @@
   },
   {
     "month": "2026-08-01",
-    "visitors": 3007,
+    "visitors": 2188,
     "projectName": "internet-radio-v2",
     "isMonthly": true
   }
