@@ -3,37 +3,31 @@
     "week": "2026-12-06",
     "visitors": 533,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 3205
+    "monthlyActiveUsers": 1884
   },
   {
     "week": "2026-11-29",
     "visitors": 1132,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 3205
+    "monthlyActiveUsers": 1884
   },
   {
     "week": "2026-11-22",
     "visitors": 1351,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 3205
+    "monthlyActiveUsers": 1884
   },
   {
     "week": "2026-11-15",
     "visitors": 1350,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 3205
+    "monthlyActiveUsers": 1884
   },
   {
     "week": "2026-11-08",
-    "visitors": 1240,
+    "visitors": 1235,
     "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 3205
-  },
-  {
-    "week": "2026-11-01",
-    "visitors": 1225,
-    "projectName": "internet-radio-v2",
-    "monthlyActiveUsers": 3205
+    "monthlyActiveUsers": 1884
   },
   {
     "month": "2026-12-01",
@@ -55,7 +49,7 @@
   },
   {
     "month": "2026-09-01",
-    "visitors": 1565,
+    "visitors": 527,
     "projectName": "internet-radio-v2",
     "isMonthly": true
   }
